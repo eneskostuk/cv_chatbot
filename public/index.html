@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muhammet Enes Kostuk | CV</title>
+<style>
+  :root { --ink:#16222e; --muted:#5b6875; --accent:#0b5c8c; --line:#dde3e9; --bg:#f3f5f7; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); }
+  main { max-width:760px; margin:32px auto 110px; background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; }
+  header { background:var(--ink); color:#fff; padding:36px 40px; }
+  h1 { margin:0; font-size:2rem; line-height:1.2; }
+  header p { margin:6px 0 0; color:#c5d2de; }
+  header a { color:#fff; margin-right:18px; }
+  section { padding:22px 40px; border-bottom:1px solid var(--line); }
+  h2 { margin:0 0 8px; font-size:1.05rem; color:var(--accent); }
+  h3 { margin:0; font-size:1rem; }
+  .meta { color:var(--muted); margin:0; font-size:.92rem; }
+  ul { margin:8px 0 0; padding-left:20px; }
+  button { font:inherit; cursor:pointer; }
+  #toggle { position:fixed; right:20px; bottom:20px; background:var(--accent); color:#fff; border:0; border-radius:30px; padding:13px 20px; box-shadow:0 6px 20px #0003; }
+  #chat { position:fixed; right:20px; bottom:84px; width:360px; max-width:calc(100vw - 32px); height:480px; max-height:calc(100dvh - 110px); background:#fff; border:1px solid var(--line); border-radius:14px; box-shadow:0 12px 40px #0003; display:flex; flex-direction:column; }
+  #chat[hidden] { display:none; }
+  .top { padding:12px 16px; border-bottom:1px solid var(--line); font-weight:600; }
+  .top small { display:block; font-weight:400; color:var(--muted); }
+  #log { flex:1; overflow-y:auto; padding:12px; display:flex; flex-direction:column; gap:8px; }
+  .msg { padding:8px 12px; border-radius:12px; max-width:85%; white-space:pre-wrap; overflow-wrap:anywhere; font-size:.93rem; }
+  .model { background:#edf1f4; align-self:flex-start; }
+  .user { background:var(--accent); color:#fff; align-self:flex-end; }
+  #chips { display:flex; flex-wrap:wrap; gap:6px; padding:0 12px 8px; }
+  #chips button { border:1px solid var(--line); background:#fff; color:var(--accent); border-radius:20px; padding:4px 10px; font-size:.85rem; }
+  form { display:flex; gap:8px; padding:12px; border-top:1px solid var(--line); }
+  input { flex:1; min-width:0; font:inherit; padding:8px 10px; border:1px solid var(--line); border-radius:8px; }
+  form button { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:8px 14px; }
+  button:disabled { opacity:.5; }
+  @media (max-width:600px) { main { margin:0 0 90px; border:0; border-radius:0; } header,section { padding-left:20px; padding-right:20px; } }
+  @media print { #toggle,#chat { display:none; } }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Muhammet Enes Kostuk</h1>
+    <p>Boğaziçi Üniversitesi · Yönetim Bilişim Sistemleri (MIS) · İstanbul</p>
+    <p><a href="mailto:eneskostuk@gmail.com">eneskostuk@gmail.com</a>
+       <a href="https://www.linkedin.com/in/muhammet-enes-kostuk-b51080324" target="_blank" rel="noopener">LinkedIn</a></p>
+  </header>
+  <section>
+    <h2>Özet</h2>
+    <p>Boğaziçi Üniversitesi Yönetim Bilişim Sistemleri bölümünde öğrenim gören ikinci sınıf öğrencisiyim. Teknik altyapımı Python, HTML ve JavaScript gibi dillerle güçlendirirken, yönetim bilimleri ve pazarlama dersleriyle analitik düşünceyi stratejik yaklaşımla birleştiriyorum. Müşteri ilişkileri ve operasyonel yönetim alanında saha deneyimine sahibim.</p>
+  </section>
+  <section>
+    <h2>Eğitim</h2>
+    <h3>Boğaziçi Üniversitesi, İstanbul</h3>
+    <p class="meta">Lisans, Yönetim Bilişim Sistemleri · Eylül 2024 – Devam ediyor · GNO: 2.74 / 4.00</p>
+    <p><strong>Temel dersler:</strong> Programlama temelleri, Python, web teknolojileri (HTML, JavaScript), pazarlama ilkeleri, veri yapıları ve karar sistemleri.</p>
+  </section>
+  <section>
+    <h2>İş Deneyimi</h2>
+    <h3>Otel Bellboy / Resepsiyon Destek Personeli</h3>
+    <p class="meta">Yaz 2024 (3 ay)</p>
+    <ul>
+      <li>Otel misafirlerine karşılama, yönlendirme ve konaklama süresince operasyonel destek sağlandı.</li>
+      <li>Çok uluslu misafir profiliyle iletişim kurularak müşteri memnuniyeti odaklı problem çözme becerileri geliştirildi.</li>
+      <li>Yoğun sezon temposunda zaman yönetimi, ekip çalışması ve stres altında hızlı karar alma süreçleri yönetildi.</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Teknik ve Yetkinlikler</h2>
+    <ul>
+      <li><strong>Programlama ve web:</strong> Python, HTML, JavaScript</li>
+      <li><strong>Veri ve işletme:</strong> Temel veri analizi, pazarlama stratejileri, karar destek sistemleri</li>
+      <li><strong>Yazılımlar ve araçlar:</strong> VS Code, Windows, Git temelleri</li>
+      <li><strong>Diller:</strong> Türkçe (ana dil), İngilizce (ileri düzey), Rusça (başlangıç)</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Projeler ve Aktiviteler</h2>
+    <ul>
+      <li><strong>Dijital Zamanlayıcı Uygulaması:</strong> Python ve Streamlit kullanarak web tabanlı interaktif bir dijital satranç zamanlayıcısı geliştirildi.</li>
+      <li><strong>Akademik ve sosyal kulüpler:</strong> Üniversite bünyesinde teknoloji ve yönetim odaklı grup projelerinde aktif rol alınmaktadır.</li>
+    </ul>
+  </section>
+</main>
+
+<div id="chat" role="dialog" aria-label="CV asistanı" hidden>
+  <div class="top">CV Asistanı<small>Yapay zeka; hata yapabilir. Kişisel bilgi yazmayın.</small></div>
+  <div id="log" aria-live="polite"></div>
+  <div id="chips">
+    <button type="button">Hangi programlama dillerini biliyor?</button>
+    <button type="button">İş deneyimi nedir?</button>
+    <button type="button">What projects has he built?</button>
+  </div>
+  <form id="form">
+    <input id="input" maxlength="500" placeholder="Bir soru yazın..." aria-label="Sorunuz" autocomplete="off">
+    <button id="send">Gönder</button>
+  </form>
+</div>
+<button id="toggle" aria-expanded="false">💬 CV'm hakkında sor</button>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const history = [];
+let busy = false;
+
+function add(role, text) {
+  const el = document.createElement("div");
+  el.className = "msg " + role;
+  el.textContent = text; // innerHTML kullanılmaz: XSS'e karşı güvenli
+  $("log").appendChild(el);
+  $("log").scrollTop = $("log").scrollHeight;
+  return el;
+}
+
+async function ask(text) {
+  if (busy || !text.trim()) return;
+  busy = true;
+  $("send").disabled = true;
+  $("input").value = "";
+  add("user", text);
+  history.push({ role: "user", text });
+  const bubble = add("model", "Yazıyor...");
+  try {
+    const res = await fetch("/api/chat", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ messages: history.slice(-7) }),
+    });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error);
+    bubble.textContent = data.reply;
+    history.push({ role: "model", text: data.reply.slice(0, 2000) });
+  } catch (e) {
+    bubble.textContent = e.message || "Bir hata oluştu.";
+    history.pop();
+  }
+  busy = false;
+  $("send").disabled = false;
+  $("log").scrollTop = $("log").scrollHeight;
+}
+
+$("toggle").onclick = () => {
+  const open = $("chat").hidden;
+  $("chat").hidden = !open;
+  $("toggle").setAttribute("aria-expanded", open);
+  if (open) $("input").focus();
+};
+$("form").onsubmit = (e) => { e.preventDefault(); ask($("input").value); };
+$("chips").onclick = (e) => { if (e.target.tagName === "BUTTON") ask(e.target.textContent); };
+add("model", "Merhaba! Muhammet'in eğitimi, deneyimi veya projeleri hakkında soru sorabilirsiniz.");
+</script>
+</body>
+</html>
