@@ -8,7 +8,7 @@ Name: Muhammet Enes Kostuk
 Summary: Sophomore undergraduate student in Management Information Systems at Boğaziçi University. Technical foundations in Python, HTML and JavaScript, plus strategic and analytical thinking from management sciences and marketing coursework. Field experience in customer relations, operational management and team leadership.
 Education: Boğaziçi University, B.A. in Management Information Systems (MIS), September 2024 - present, Istanbul, Turkey. GPA 2.74 / 4.00.
 Coursework: Programming Fundamentals, Python, Web Technologies (HTML, JavaScript), Principles of Marketing, Data Structures, Decision Support Systems.
-Work: Hotel Bellboy / Front Desk Support Staff, Summer 2024 (3 months). Welcomed and guided guests and gave operational support; customer-centric problem solving with international guests; time management, teamwork and rapid decisions under high-season pressure.
+Work: Hotel Bellboy / Front Desk Support Staff, Summer 2025 (3 months). Welcomed and guided guests and gave operational support; customer-centric problem solving with international guests; time management, teamwork and rapid decisions under high-season pressure.
 Programming and web: Python, HTML, JavaScript
 Data and business: Basic Data Analysis, Marketing Strategies, Decision Support Systems
 Tools: VS Code, Windows, Git Fundamentals
