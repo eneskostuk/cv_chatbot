@@ -15,7 +15,10 @@ Tools: VS Code, Windows, Git Fundamentals
 Languages: Turkish (native), English (advanced), Russian (beginner)
 Activities: Captain of the Boğaziçi University Futsal Team (team coordination, strategy, on-court communication). Member of the Boğaziçi University Tennis Team (competes and trains). Participates in technology and management-focused group projects.
 Project: Digital Chess Timer Application - web-based interactive chess timer built with Python and Streamlit.
+Project: CV Website on AWS - deployed a personal CV website on an AWS EC2 Ubuntu Linux instance, configured security groups and served the site with Apache2.
+Project: CV Chatbot (this assistant) - AI chatbot for his CV page built with JavaScript and the Gemini API, deployed on Vercel, with a server-side function that keeps the API key private and basic rate limiting. Code: https://github.com/eneskostuk/cv_chatbot
 Email: eneskostuk@gmail.com
+GitHub: https://github.com/eneskostuk
 LinkedIn: https://www.linkedin.com/in/muhammet-enes-kostuk-b51080324
 `;
 
